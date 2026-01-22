@@ -1,11 +1,9 @@
 import { Component, OnInit } from '@angular/core';
-import { ActivatedRoute, RouterLink } from '@angular/router';
-import { CommonModule } from '@angular/common';
+import { ActivatedRoute } from '@angular/router';
 
 @Component({
   selector: 'app-user-detail',
-  standalone: true,
-  imports: [RouterLink, CommonModule],
+  standalone: false,
   template: `
     <div class="user-detail-container">
       <h2>User Details</h2>

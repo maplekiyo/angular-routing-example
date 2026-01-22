@@ -1,10 +1,8 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-home',
-  standalone: true,
-  imports: [RouterLink],
+  standalone: false,
   template: `
     <div class="home-container">
       <h1>Welcome to Angular Routing Example</h1>
